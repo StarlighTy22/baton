@@ -1,2 +1,6 @@
-# baton
-An AI creative workstation: you conduct, AI and your tools play. Edit any bar, no re-rolling.
+# Baton（暂名）
+
+AI 创作工作台：你来指挥，AI 和你的软件来演奏。每一步都是能改的中间产物，哪一小节不满意就只改那一小节，不用重新抽一遍。
+
+状态：暂未开工，计划 2027 年开始。
+授权：暂未开放授权（保留所有权利）。
